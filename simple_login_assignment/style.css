@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+h2 {
+    text-align: center;
+    color: #333333;
+}
+form {
+    background-color: white;
+    width: 350px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid gray;
+}
+label {
+    display: block;
+    margin-top: 10px;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+.inline {
+    display: inline;
+    margin-right: 10px;
+}
+button {
+    padding: 8px 15px;
+    margin-right: 5px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background-color: darkblue;
+}
+#message {
+    text-align: center;
+    color: blue;
+}
+#message.error {
+    color: red;
+}
